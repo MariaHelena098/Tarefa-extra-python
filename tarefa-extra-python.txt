@@ -1,0 +1,43 @@
+#Descobrindo se um número é múltiplo de 2 e de 3:
+
+valor = int(input("Digite um número: "))
+if valor > 0:
+    if valor % 2 == 0 and valor % 3 == 0:
+        print("Múltiplo de 2 e de 3")
+    else:
+        print("Não atende")
+else:
+    print("Número inválido")
+
+#Descobrindo se número está dentro de um intervalo de 1 a 100:
+
+valor = int(input("Digite um número: "))
+if valor >= 1 and valor <= 100:
+    if valor % 2 == 0:
+        print("Par no intervalo")
+    else: 
+        print("Ìmpar no intervalo")
+else:
+    print("Fora do intervalo")
+
+#Se números forem positivos: some, se não calcule o produto entre eles:
+
+primeiro_valor = int(input("Digite o primeiro valor: "))
+segundo_valor = int(input("Digite o segundo valor: "))
+if primeiro_valor and segundo_valor > 0:
+    resultado = primeiro_valor + segundo_valor
+    print(resultado)
+else:
+    resultado = primeiro_valor * segundo_valor
+    print(resultado)
+
+#Descobrindo se um número é múltiplo de 5:
+
+valor = int(input("Digite um número: "))
+if valor % 5 == 0:
+    if valor > 50:
+        print("Múltiplo alto")
+    else:
+        print("Múltiplo baixo")
+else:
+    print("Não é múltiplo")
